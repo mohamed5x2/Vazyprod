@@ -1,0 +1,49 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Barlow Condensed,85,&H00FFFFFF,&H00FFFFFF,&H80000000,&HA0000000,-1,0,0,0,100,100,0,0,1,2,3,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:06.00,Default,,0,0,0,,{\an7\pos(76,136)\fs54\fsp2}HAITI\N{\fs40\c&H59C3FF&}1825
+Dialogue: 0,0:00:06.00,0:00:10.00,Default,,0,0,0,,{\an7\pos(76,136)\fs54\fsp2}FRANCE\N{\fs40\c&H59C3FF&}COLONIAL EMPIRE
+Dialogue: 0,0:00:10.00,0:00:21.00,Default,,0,0,0,,{\an7\pos(76,136)\fs54\fsp2}05 / ALGERIA\N{\fs40\c&H59C3FF&}FROM 1830
+Dialogue: 0,0:00:21.00,0:00:32.00,Default,,0,0,0,,{\an7\pos(76,136)\fs54\fsp2}04 / CONGO\N{\fs40\c&H59C3FF&}1921 – 1934
+Dialogue: 0,0:00:32.00,0:00:45.00,Default,,0,0,0,,{\an7\pos(76,136)\fs54\fsp2}03 / MADAGASCAR\N{\fs40\c&H59C3FF&}1947
+Dialogue: 0,0:00:45.00,0:00:53.00,Default,,0,0,0,,{\an7\pos(76,136)\fs54\fsp2}02 / SAINT-DOMINGUE\N{\fs40\c&H59C3FF&}1791
+Dialogue: 0,0:00:53.00,0:01:00.00,Default,,0,0,0,,{\an7\pos(76,136)\fs54\fsp2}SAINT-DOMINGUE\N{\fs40\c&H59C3FF&}1802
+Dialogue: 0,0:01:00.00,0:01:08.00,Default,,0,0,0,,{\an7\pos(76,136)\fs54\fsp2}HAITI\N{\fs40\c&H59C3FF&}JANUARY 1, 1804
+Dialogue: 0,0:01:08.00,0:01:14.00,Default,,0,0,0,,{\an7\pos(76,136)\fs54\fsp2}01 / HAITI\N{\fs40\c&H59C3FF&}1825
+Dialogue: 0,0:01:14.00,0:01:25.00,Default,,0,0,0,,{\an7\pos(76,136)\fs54\fsp2}THE BILL\N{\fs40\c&H59C3FF&}1825
+Dialogue: 0,0:01:25.00,0:01:30.00,Default,,0,0,0,,{\an7\pos(76,136)\fs54\fsp2}HAITI\N{\fs40\c&H59C3FF&}1825
+Dialogue: 0,0:00:00.00,0:00:02.00,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}YOU FIGHT FOR YOUR\N{\c&H59C3FF&}FREEDOM.
+Dialogue: 0,0:00:02.00,0:00:04.00,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}THEN THE PEOPLE WHO\N{\c&H59C3FF&}ENSLAVED
+Dialogue: 0,0:00:04.00,0:00:06.00,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}YOU SEND YOU A BILL.
+Dialogue: 0,0:00:06.00,0:00:10.00,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}FIVE STORIES FROM THE\N{\c&H59C3FF&}FRENCH COLONIAL EMPIRE.
+Dialogue: 0,0:00:10.00,0:00:12.00,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}FIVE. ALGERIA.
+Dialogue: 0,0:00:12.00,0:00:14.75,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}AFTER THE INVASION OF\N{\c&H59C3FF&}EIGHTEEN THIRTY,
+Dialogue: 0,0:00:14.75,0:00:17.50,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}FRANCE SEIZED FARMLAND\N{\c&H59C3FF&}FROM ALGERIAN FAMILIES.
+Dialogue: 0,0:00:17.50,0:00:21.00,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}EUROPEAN SETTLERS TOOK\N{\c&H59C3FF&}OVER THEIR LAND.
+Dialogue: 0,0:00:21.00,0:00:24.00,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}FOUR. IN CONGO, FRENCH\N{\c&H59C3FF&}OFFICIALS FORCED
+Dialogue: 0,0:00:24.00,0:00:27.00,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}PEOPLE TO BUILD A\N{\c&H59C3FF&}RAILWAY.
+Dialogue: 0,0:00:27.00,0:00:32.00,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}THOUSANDS OF WORKERS\N{\c&H59C3FF&}DIED DURING\N{\c&H59C3FF&}CONSTRUCTION.
+Dialogue: 0,0:00:32.00,0:00:35.50,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}THREE. IN NINETEEN\N{\c&H59C3FF&}FORTY-SEVEN, PEOPLE IN
+Dialogue: 0,0:00:35.50,0:00:39.00,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}MADAGASCAR ROSE UP\N{\c&H59C3FF&}AGAINST FRENCH RULE.
+Dialogue: 0,0:00:39.00,0:00:42.00,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}VIOLENCE, HUNGER AND\N{\c&H59C3FF&}DISEASE CLAIMED
+Dialogue: 0,0:00:42.00,0:00:45.00,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}TENS OF THOUSANDS OF\N{\c&H59C3FF&}LIVES.
+Dialogue: 0,0:00:45.00,0:00:49.00,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}TWO. IN SEVENTEEN\N{\c&H59C3FF&}NINETY-ONE, ENSLAVED\N{\c&H59C3FF&}PEOPLE ROSE
+Dialogue: 0,0:00:49.00,0:00:53.00,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}UP IN THE FRENCH COLONY\N{\c&H59C3FF&}OF SAINT-DOMINGUE.
+Dialogue: 0,0:00:53.00,0:00:58.00,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}NAPOLEON SENT AN ARMY TO\N{\c&H59C3FF&}REGAIN CONTROL.
+Dialogue: 0,0:00:58.00,0:01:00.00,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}HIS ARMY LOST.
+Dialogue: 0,0:01:00.00,0:01:02.70,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}ON JANUARY FIRST,\N{\c&H59C3FF&}EIGHTEEN OH
+Dialogue: 0,0:01:02.70,0:01:05.40,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}FOUR, THE VICTORS\N{\c&H59C3FF&}DECLARED INDEPENDENCE.
+Dialogue: 0,0:01:05.40,0:01:08.00,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}HAITI WAS BORN.
+Dialogue: 0,0:01:08.00,0:01:11.00,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}ONE. TWENTY-ONE YEARS\N{\c&H59C3FF&}LATER, FRENCH
+Dialogue: 0,0:01:11.00,0:01:14.00,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}WARSHIPS APPEARED OFF\N{\c&H59C3FF&}HAITI'S COAST.
+Dialogue: 0,0:01:14.00,0:01:17.00,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}FRANCE DEMANDED A\N{\c&H59C3FF&}HUNDRED AND FIFTY
+Dialogue: 0,0:01:17.00,0:01:20.00,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}MILLION FRANCS TO\N{\c&H59C3FF&}RECOGNIZE HAITI'S\N{\c&H59C3FF&}INDEPENDENCE.
+Dialogue: 0,0:01:20.00,0:01:22.60,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}AND WHO GOT THE\N{\c&H59C3FF&}COMPENSATION?
+Dialogue: 0,0:01:22.60,0:01:25.00,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}FORMER SLAVE OWNERS.
+Dialogue: 0,0:01:25.00,0:01:30.00,Default,,0,0,0,,{\pos(511,1420)\fs80\bord4\3c&H171211&\3a&H25&}THE PEOPLE THEY HAD\N{\c&H59C3FF&}ENSLAVED RECEIVED\N{\c&H59C3FF&}NOTHING.
